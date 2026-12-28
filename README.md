@@ -1,42 +1,20 @@
-# Joven's Beginner Projects
+# Joven's Python Learning Journey
 
-This repository holds small projects from my Python learning journey.
+This repository contains my beginner-friendly Python projects as I learn and build.
 
-## Projects
+## Project
 
-| Project | What it does | Start here |
-| --- | --- | --- |
-| Number Guessing Game | Guess a secret number from 1 to 20. | [guessing_game.py](guessing_game.py) |
-| Tiny Garden Defense | Plant pixel-style sprouts to protect a garden from goofy bugs. | [Open the actual game code: main.py](tiny-garden-defense/main.py) · [How to play](tiny-garden-defense/README.md) |
+### Number Guessing Game
+Guess a secret number from 1 to 20. This project practices input, variables, loops, conditions, and random numbers.
 
-## Run the Number Guessing Game
-
-Install Python 3, open PowerShell or Terminal in this repository folder, and run:
+Run it from this folder with:
 
 ```powershell
 python guessing_game.py
 ```
 
-## Run Tiny Garden Defense
+## More projects
 
-The garden game is **not** in `guessing_game.py`; its code is inside the `tiny-garden-defense` folder.
-
-Open PowerShell or Terminal in that folder, then run:
-
-```powershell
-python -m pip install pygame
-python main.py
-```
-
-Or, from the repository's top-level folder, run:
-
-```powershell
-python -m pip install pygame
-python tiny-garden-defense/main.py
-```
-
-## About this learning journey
-
-I’m learning by making small projects, trying new ideas, and improving them one step at a time.
+My pixel-style lane-defense game, **Joven's Tiny Garden Defense**, now has its own repository: [open the game](https://github.com/jovenjr-marquez/jovens-tiny-garden-defense).
 
 — Joven
