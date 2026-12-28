@@ -2,23 +2,21 @@
 
 A beginner-friendly Python game where you try to guess a randomly chosen number.
 
-## How to play
+## Play the guessing game
 
 1. Install Python 3.
-2. Download or clone this repository.
-3. Open a terminal in the project folder.
-4. Run:
-
-```bash
-python guessing_game.py
-```
+2. Open PowerShell or Terminal in this folder.
+3. Run: `python guessing_game.py`
 
 Guess a whole number from 1 to 20. The game tells you if your guess is too high or too low. Type `q` to quit.
 
+## Try the pixel game
+
+This repository also includes **Joven's Tiny Garden Defense**, an original lane-defense game made with Pygame. See [the game instructions](tiny-garden-defense/README.md).
+
 ## What you can learn
 
-- Variables and numbers
-- User input
-- `if` statements
-- A `while` loop
+- Variables, numbers, and user input
+- `if` statements and `while` loops
 - Python's built-in `random` module
+- A simple game loop and drawing with Pygame
