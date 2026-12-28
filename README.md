@@ -1,22 +1,31 @@
-# Python Guessing Game
+# Joven's Beginner Projects
 
-A beginner-friendly Python game where you try to guess a randomly chosen number.
+Welcome! This repository is where I build and share small projects while learning Python. Each project is beginner-friendly, and the code is meant to be explored and improved over time.
 
-## Play the guessing game
+## Projects
 
-1. Install Python 3.
-2. Open PowerShell or Terminal in this folder.
-3. Run: `python guessing_game.py`
+| Project | What it does | Skills practiced |
+| --- | --- | --- |
+| [Number Guessing Game](guessing_game.py) | Guess a secret number from 1 to 20. | Input, variables, loops, conditions, random numbers |
+| [Tiny Garden Defense](tiny-garden-defense/README.md) | Plant pixel-style sprouts to protect a garden from goofy bugs. | Pygame, game loops, drawing, lists, collision checks |
 
-Guess a whole number from 1 to 20. The game tells you if your guess is too high or too low. Type `q` to quit.
+## Getting started
 
-## Try the pixel game
+Install [Python 3](https://www.python.org/downloads/) first. For the number game, open PowerShell or Terminal in this repository folder and run:
 
-This repository also includes **Joven's Tiny Garden Defense**, an original lane-defense game made with Pygame. See [the game instructions](tiny-garden-defense/README.md).
+```powershell
+python guessing_game.py
+```
 
-## What you can learn
+For Tiny Garden Defense, install Pygame and follow the [game's setup guide](tiny-garden-defense/README.md):
 
-- Variables, numbers, and user input
-- `if` statements and `while` loops
-- Python's built-in `random` module
-- A simple game loop and drawing with Pygame
+```powershell
+python -m pip install pygame
+python tiny-garden-defense/main.py
+```
+
+## About this learning journey
+
+I’m learning by making small projects, trying new ideas, and improving them one step at a time. Suggestions and kind feedback are welcome.
+
+— Joven
